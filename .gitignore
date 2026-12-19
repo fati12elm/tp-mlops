@@ -1,0 +1,61 @@
+.venv/
+mlartifacts/
+mlflow.db
+__pycache__/
+*.pyc
+
+# Environnements virtuels
+venv/
+.venv/
+
+# Cache Python et tests
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Configuration locale
+.vscode/
+.idea/
+
+# Secrets et certificats locaux
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+**/certs/
+
+# Dépendances JavaScript
+node_modules/
+.expo/
+.npm/
+
+# Fichiers générés Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# MLflow
+mlartifacts/
+mlruns/
+mlflow.db*
+*.sqlite3
+
+# Cache DVC et configuration locale
+.dvc/cache/
+.dvc/tmp/
+.dvc/config.local
+
+# Fichiers temporaires et archives volumineuses
+*.tmp
+*.tar
+*.tar.gz
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini

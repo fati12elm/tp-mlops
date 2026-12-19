@@ -1,0 +1,12 @@
+=== CONTROLE XAI TP8 ===
+
+[1] Verification additivite SHAP
+{'prediction': 0.6738, 'reconstruction': 0.6738, 'ecart': 0.0, 'ok': True}
+
+[2] Detection fuite
+{'disponible': True, 'f1': 0.9323, 'top_feature': 'statut_enquete', 'top_value': 0.7537, 'importances': {'statut_enquete': 0.7537, 'montant': 0.2853, 'nuit': 0.0561, 'anciennete': 0.0463, 'freq_24h': 0.045}, 'fuite_detectee': True}
+
+[3] Verification artifacts
+{'tous_presents': True, 'etat': {'reports/shap_global.png': True, 'reports/shap_benali.png': True, 'reports/shap_montant.png': True, 'reports/pdp_ice.png': True, 'reports/monotonie.png': True, 'reports/h2o_shap.png': True, 'MODEL_CARD.md': True}}
+
+ALERTE: fuite de donnees detectee via 'statut_enquete'.

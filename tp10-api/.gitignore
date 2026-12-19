@@ -1,0 +1,5 @@
+.venv
+.env
+certs
+__pycache__
+models/model_avant_tp10.pkl
